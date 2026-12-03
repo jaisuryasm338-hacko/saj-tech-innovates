@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website structure
+
+- Keep the SAJ TECH site in TanStack file-based routes, with a shared marketing shell and separate pages for distinct company sections, so each page has its own shareable URL and metadata.
