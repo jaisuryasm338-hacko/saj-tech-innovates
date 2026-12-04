@@ -1,14 +1,38 @@
-# Welcome to your Lovable project
+# SAJ Tech Innovates
+
+Project: SAJ TECH – Innovating Today. Engineering Tomorrow.
+
+Build a premium, responsive technology company website with:
+
+Home and About
+
+AI & Automation
+
+Web and Software Development
+
+Products: Smart Retail Billing, SpendWise and VisionAid
+
+Projects: HelpLink, StartupForge AI and NGO Awareness
+
+Technologies and development process
+
+Contact form
+
+Responsive mobile navigation
+
+Design: Dark navy background, electric blue accents, modern typography, elegant animations and professional startup branding.
+
+Technology: React, TypeScript and Tailwind CSS.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/baf8cbcb-4885-4f46-bc68-7ad6d7334d86).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +44,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
