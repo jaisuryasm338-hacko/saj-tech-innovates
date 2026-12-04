@@ -11,6 +11,7 @@ import {
   Cpu,
   Eye,
   HeartHandshake,
+  Layers3,
   Megaphone,
   Menu,
   Rocket,
@@ -595,6 +596,14 @@ export function ContactPage() {
   const [errors, setErrors] = useState<ContactErrors>({});
   const [status, setStatus] = useState("");
 
+  function clearFieldError(field: ContactField) {
+    setErrors((previous) => {
+      const next = { ...previous };
+      delete next[field];
+      return next;
+    });
+  }
+
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setStatus("");
@@ -644,17 +653,17 @@ export function ContactPage() {
           <div className="form-heading"><div><Eyebrow>Say hello</Eyebrow><h2>Tell us about it.</h2></div><span className="form-icon"><Send aria-hidden="true" /></span></div>
           <div className="form-field">
             <Label htmlFor="contact-name" className="form-label">Your name</Label>
-            <Input id="contact-name" name="name" type="text" autoComplete="name" maxLength={100} placeholder="Name" className="site-input" aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "name-error" : undefined} onChange={() => setErrors((previous) => ({ ...previous, name: undefined }))} />
+            <Input id="contact-name" name="name" type="text" autoComplete="name" maxLength={100} placeholder="Name" className="site-input" aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "name-error" : undefined} onChange={() => clearFieldError("name")} />
             {errors.name && <p id="name-error" className="field-error">{errors.name}</p>}
           </div>
           <div className="form-field">
             <Label htmlFor="contact-email" className="form-label">Email address</Label>
-            <Input id="contact-email" name="email" type="email" autoComplete="email" maxLength={255} placeholder="you@example.com" className="site-input" aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "email-error" : undefined} onChange={() => setErrors((previous) => ({ ...previous, email: undefined }))} />
+            <Input id="contact-email" name="email" type="email" autoComplete="email" maxLength={255} placeholder="you@example.com" className="site-input" aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "email-error" : undefined} onChange={() => clearFieldError("email")} />
             {errors.email && <p id="email-error" className="field-error">{errors.email}</p>}
           </div>
           <div className="form-field">
             <Label htmlFor="contact-message" className="form-label">What are you looking to build?</Label>
-            <Textarea id="contact-message" name="message" rows={5} maxLength={2000} placeholder="A little about your idea, challenge, or project…" className="site-input site-textarea" aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "message-error" : undefined} onChange={() => setErrors((previous) => ({ ...previous, message: undefined }))} />
+            <Textarea id="contact-message" name="message" rows={5} maxLength={2000} placeholder="A little about your idea, challenge, or project…" className="site-input site-textarea" aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "message-error" : undefined} onChange={() => clearFieldError("message")} />
             {errors.message && <p id="message-error" className="field-error">{errors.message}</p>}
           </div>
           <Button type="submit" size="lg" className="button-primary form-submit">Prepare email <ArrowRight aria-hidden="true" /></Button>
